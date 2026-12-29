@@ -244,13 +244,8 @@ win-1~1.mp3 (이김)
 lose-1~1.mp3 (짐)
   Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
   Rocks Crumbling from room or cave / ALLANZ10D / CC0 1.0 / https://freesound.org/people/ALLANZ10D/sounds/155934/
-dice-1~4.mp3 (주사위가 한 번 튈 때)
-  die-throw-1 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
-  Bones rattle / congusbongus / CC0 1.0 / https://opengameart.org/content/bones-rattle
-  Book Drop - 10 / SpaceJoe / CC0 1.0 / https://freesound.org/people/SpaceJoe/sounds/484906/
-  die-throw-2 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
-  die-throw-3 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
-  die-throw-4 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+dice-1~1.mp3 (주사위)
+  dice-throw-1 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
 end-flare-1~3.mp3 (끝 장면: 불이 크게 타오름)
   fire-whoosh.wav / hnhnh / CC0 1.0 / https://freesound.org/people/hnhnh/sounds/244926/
   Up In Flames / The_Sushi / CC0 1.0 / https://freesound.org/people/The_Sushi/sounds/726563/

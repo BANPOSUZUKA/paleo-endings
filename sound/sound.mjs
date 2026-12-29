@@ -22,7 +22,7 @@ const LOOP = 32;                                            // s: a loop plays i
 const FAR = [15, 40];                                       // s between two sounds from far away
 const FADE = 1.2;                                           // s: as long as day turns to night
 
-const TUNE = /^(day|night|win|lose|dream|join|use-flute)$/;                       // keeps its pitch and loudness
+const TUNE = /^(day|night|win|lose|dream|join|use-flute|dice)$/;                  // keeps its pitch and loudness
 const AFTER = /^(land-|cry-|storm|rockfall|danger)/;                             // heard once the card has turned over, and one after the other
 const HEAVY = /^(win|lose|death|mural|storm|rockfall|cry-(mammoth|cat|bear|whale)|end-(flare|shatter|blizzard|grind))$/;   // the music makes room
 const echo = (name) => /^(click|dice|eat|card-)/.test(name) ? 0.05 : /^far-/.test(name) ? 0.8 : /^(food|wood|stone|craft|use-|land-|go$|heal)/.test(name) ? 0.16 : 0.32;
