@@ -1,0 +1,439 @@
+팔레오에 쓴 소리와 음악
+
+효과음 (녹음을 잘라 겹침)
+click-1~4.mp3 (단추)
+  Bones rattle / congusbongus / CC0 1.0 / https://opengameart.org/content/bones-rattle
+  Single rock hitting wood.wav / worthahep88 / CC0 1.0 / https://freesound.org/people/worthahep88/sounds/319226/
+  Stick Hitting a Dreadlock (Small thud) / Rudmer_Rotteveel / CC0 1.0 / https://freesound.org/people/Rudmer_Rotteveel/sounds/330997/
+  Single Rock hitting wood 4.wav / worthahep88 / CC0 1.0 / https://freesound.org/people/worthahep88/sounds/319227/
+card-open-1~5.mp3 (카드 공개)
+  Playing cards - Shuffling deck & deal / Vrymaa / CC0 1.0 / https://freesound.org/people/Vrymaa/sounds/734631/
+  Throwing Cards On Table / HogantheLogan / CC0 1.0 / https://freesound.org/people/HogantheLogan/sounds/466796/
+  Book Drop - 10 / SpaceJoe / CC0 1.0 / https://freesound.org/people/SpaceJoe/sounds/484906/
+  cloth3 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+card-move-1~4.mp3 (카드가 옮겨 감)
+  Playing cards - Shuffling deck & deal / Vrymaa / CC0 1.0 / https://freesound.org/people/Vrymaa/sounds/734631/
+  cloth3 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  card-slide-7 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+card-discard-1~4.mp3 (카드 버리기)
+  card-shove-1 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+  Book Drop - 10 / SpaceJoe / CC0 1.0 / https://freesound.org/people/SpaceJoe/sounds/484906/
+  card-shove-2 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+  card-shove-3 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+  card-shove-4 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+card-shuffle-1~2.mp3 (카드 섞기)
+  card flipping.aif / trundlefly / CC0 1.0 / https://freesound.org/people/trundlefly/sounds/196575/
+  cloth3 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  Book Drop - 10 / SpaceJoe / CC0 1.0 / https://freesound.org/people/SpaceJoe/sounds/484906/
+food-1~3.mp3 (식량 얻기)
+  Dropping bag of veggies onto floor repeatedly.wav / DSCreative / CC0 1.0 / https://freesound.org/people/DSCreative/sounds/436495/
+  Bag Of Flour Dropped On Counter Top.wav / bbrocer / CC0 1.0 / https://freesound.org/people/bbrocer/sounds/382642/
+  Book Drop - 10 / SpaceJoe / CC0 1.0 / https://freesound.org/people/SpaceJoe/sounds/484906/
+wood-1~3.mp3 (나무 얻기)
+  Deep Bone Crack/Break SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/deep-bone-crackbreak-sfx
+  Firewood, looking after.wav / Ryding / CC0 1.0 / https://freesound.org/people/Ryding/sounds/109314/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+  Foley_Object_Basket_WithWood_Stick_Throw_Into_Sequence_Stereo / Nox_Sound / CC0 1.0 / https://freesound.org/people/Nox_Sound/sounds/846928/
+stone-1~3.mp3 (돌 얻기)
+  Single Rock hit dirt 2.wav / worthahep88 / CC0 1.0 / https://freesound.org/people/worthahep88/sounds/319229/
+  Tumbling Rocks / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/488660/
+  Large rocks.mp3 / shatterstars / CC0 1.0 / https://freesound.org/people/shatterstars/sounds/402584/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+  Deep Bone Crack/Break SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/deep-bone-crackbreak-sfx
+eat-1~2.mp3 (식량을 먹음)
+  apple - bite 01.wav / Anthousai / CC0 1.0 / https://freesound.org/people/Anthousai/sounds/398756/
+  cloth3 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  Crunch / steenish / CC0 1.0 / https://freesound.org/people/steenish/sounds/528962/
+craft-1~3.mp3 (도구 만들기)
+  Thai_MorTar_Pestle.wav / werapol / CC0 1.0 / https://freesound.org/people/werapol/sounds/337619/
+  Large rocks.mp3 / shatterstars / CC0 1.0 / https://freesound.org/people/shatterstars/sounds/402584/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+  Boots Gravel Feet Slide  1_5 / Joao_Janz / CC0 1.0 / https://freesound.org/people/Joao_Janz/sounds/504383/
+help-1~3.mp3 (지원)
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  Perc_Hand Drum_Djembe 1_ Vel 6 / CAT-FOX_ALEX / CC0 1.0 / https://freesound.org/people/CAT-FOX_ALEX/sounds/878090/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Hand_Drum_UI_Processed_-04 / SignatureSoundsOrg / CC0 1.0 / https://freesound.org/people/SignatureSoundsOrg/sounds/883576/
+wound-1~3.mp3 (부상)
+  Major punch / janbezouska / CC0 1.0 / https://freesound.org/people/janbezouska/sounds/399183/
+  Fleshy Bone Break/Snap SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/fleshy-bone-breaksnap-sfx
+  Hit_Impact / gulfstreamav / CC0 1.0 / https://freesound.org/people/gulfstreamav/sounds/842508/
+  Meat Slap 1 / magnuswaker / CC0 1.0 / https://freesound.org/people/magnuswaker/sounds/540077/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+death-1~3.mp3 (사람을 잃고 해골)
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Hit reverb (natural) / xkeril / CC0 1.0 / https://freesound.org/people/xkeril/sounds/701309/
+  Fleshy Bone Break/Snap SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/fleshy-bone-breaksnap-sfx
+  Bone Breaks (celery snaps) / ericnorcross81 / CC0 1.0 / https://freesound.org/people/ericnorcross81/sounds/574752/
+  Dark Cave Horns Fantasy Creatures War Thriller Scary Atmo / szegvari / CC0 1.0 / https://freesound.org/people/szegvari/sounds/609422/
+  Hit_Impact / gulfstreamav / CC0 1.0 / https://freesound.org/people/gulfstreamav/sounds/842508/
+mural-1~1.mp3 (벽화 조각 얻기)
+  Scraping Stone  / dslrguide / CC0 1.0 / https://freesound.org/people/dslrguide/sounds/321488/
+  Stone Push / msavioti / CC0 1.0 / https://freesound.org/people/msavioti/sounds/558216/
+  Deep Bone Crack/Break SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/deep-bone-crackbreak-sfx
+  Large rocks.mp3 / shatterstars / CC0 1.0 / https://freesound.org/people/shatterstars/sounds/402584/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  SFX_stone_pebble_gravel.wav / EricsSoundschmiede / CC0 1.0 / https://freesound.org/people/EricsSoundschmiede/sounds/669451/
+  Didgeridoo.wav / Jandre160108 / CC0 1.0 / https://freesound.org/people/Jandre160108/sounds/437396/
+land-forest-1~3.mp3 (카드 공개: 숲)
+  Walking on dry leaves and twigs.wav / gabytoledosci / CC0 1.0 / https://freesound.org/people/gabytoledosci/sounds/398267/
+land-water-1~3.mp3 (카드 공개: 강, 늪)
+  Water Splash in Lake 05.wav / vero.marengere / CC0 1.0 / https://freesound.org/people/vero.marengere/sounds/524524/
+  Creek Trickle / willstepp / CC0 1.0 / https://freesound.org/people/willstepp/sounds/188296/
+  Rocks Thrown in Water / Kraftaggregat / CC0 1.0 / https://freesound.org/people/Kraftaggregat/sounds/737644/
+  Walking through water / rosenberg3 / CC0 1.0 / https://freesound.org/people/rosenberg3/sounds/627004/
+land-rock-1~4.mp3 (카드 공개: 산, 동굴, 봉우리)
+  Tumbling Rocks / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/488660/
+  Boots Gravel Feet Slide  1_5 / Joao_Janz / CC0 1.0 / https://freesound.org/people/Joao_Janz/sounds/504383/
+  Rocks Crumbling from room or cave / ALLANZ10D / CC0 1.0 / https://freesound.org/people/ALLANZ10D/sounds/155934/
+  Large rocks.mp3 / shatterstars / CC0 1.0 / https://freesound.org/people/shatterstars/sounds/402584/
+land-snow-1~3.mp3 (카드 공개: 겨울)
+  FOOT_STEPS_SNOW_HEAVY.wav / alexo400 / CC0 1.0 / https://freesound.org/people/alexo400/sounds/543385/
+  Footsteps_Mountain_Boots_Snow_Walk_Mono.wav / Nox_Sound / CC0 1.0 / https://freesound.org/people/Nox_Sound/sounds/613849/
+land-sea-1~2.mp3 (카드 공개: 바다)
+  Crashing Waves into Rocks 1 / amholma / CC0 1.0 / https://freesound.org/people/amholma/sounds/376799/
+land-fire-1~2.mp3 (카드 공개: 화산)
+  Lava Loop 2 / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/474850/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Lava Loop 1 / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/474849/
+land-home-1~3.mp3 (카드 공개: 집)
+  campfire medium slight forest slap echo.flac / kyles / CC0 1.0 / https://freesound.org/people/kyles/sounds/453784/
+land-person-1~3.mp3 (카드 공개: 사람)
+  Hiking Boot Footsteps on Grass / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/521587/
+  cloth3 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  cloth4 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  cloth1 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+danger-1~2.mp3 (빨간 카드 공개)
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  Bones rattle / congusbongus / CC0 1.0 / https://opengameart.org/content/bones-rattle
+secret-1~2.mp3 (비밀 카드)
+  WOODEN WINDCHIMES.wav / Alex_hears_things / CC0 1.0 / https://freesound.org/people/Alex_hears_things/sounds/412416/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+dream-1~2.mp3 (꿈 카드)
+  Flute Chamber (beautiful winds deep reverb) / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/814710/
+  bamboo wind chimes.wav / laffik / CC0 1.0 / https://freesound.org/people/laffik/sounds/587294/
+  Natural Native Flute with Lush Reverb / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/816095/
+cry-mammoth-1~3.mp3 (매머드, 코끼리)
+  Elephant Trumpets Growls.flac / D.jones / CC0 1.0 / https://freesound.org/people/D.jones/sounds/527845/
+  Giant step / DasWaff / CC0 1.0 / https://freesound.org/people/DasWaff/sounds/721601/
+  Voice elephant.mp3 / vataaa / CC0 1.0 / https://freesound.org/people/vataaa/sounds/148873/
+cry-wolf-1~3.mp3 (늑대)
+  Wolf howl / NaturesTemper / CC0 1.0 / https://freesound.org/people/NaturesTemper/sounds/398430/
+  howl.wav / taure / CC0 1.0 / https://freesound.org/people/taure/sounds/369589/
+  Low dog growl / randbsoundbites / CC0 1.0 / https://freesound.org/people/randbsoundbites/sounds/829986/
+cry-cat-1~3.mp3 (사자, 호랑이, 검치호, 표범)
+  lion_growls.wav / stratcat322 / CC0 1.0 / https://freesound.org/people/stratcat322/sounds/270383/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Lion Growl.wav / LilMati / CC0 1.0 / https://freesound.org/people/LilMati/sounds/516829/
+cry-bear-1~2.mp3 (곰)
+  Roar.wav / waxsocks / CC0 1.0 / https://freesound.org/people/waxsocks/sounds/410343/
+  Bear Angry Growl / celldroid / CC0 1.0 / https://freesound.org/people/celldroid/sounds/763026/
+cry-boar-1~3.mp3 (멧돼지, 돼지, 맥)
+  Pig.ogg / egomassive / CC0 1.0 / https://freesound.org/people/egomassive/sounds/536746/
+  Swine - Pig; Dinosaur-like Grunt / TheKingOfGeeks360 / CC0 1.0 / https://freesound.org/people/TheKingOfGeeks360/sounds/842313/
+cry-ox-1~2.mp3 (들소, 황소, 소)
+  Bovines - Cattle; Loud Bellow from Hereford Bull / TheKingOfGeeks360 / CC0 1.0 / https://freesound.org/people/TheKingOfGeeks360/sounds/827111/
+cry-goat-1~3.mp3 (산양, 염소, 양)
+  Nigerian Dwarf Buck Goat / satoristudios3 / CC0 1.0 / https://freesound.org/people/satoristudios3/sounds/677220/
+  Ewe Shetland Sheep Baa / satoristudios3 / CC0 1.0 / https://freesound.org/people/satoristudios3/sounds/692900/
+  goat.mp3 / saha213131 / CC0 1.0 / https://freesound.org/people/saha213131/sounds/683259/
+cry-dodo-1~3.mp3 (도도)
+  Turkey - Gobble 6 - 96kHz.wav / JarredGibb / CC0 1.0 / https://freesound.org/people/JarredGibb/sounds/233121/
+  Turkey - Gobble 4 - 96kHz.wav / JarredGibb / CC0 1.0 / https://freesound.org/people/JarredGibb/sounds/233126/
+  Turkey - Gobble 5 - 96kHz.wav / JarredGibb / CC0 1.0 / https://freesound.org/people/JarredGibb/sounds/233120/
+cry-bird-1~3.mp3 (큰 새)
+  red-tailed-hawk-flying-away.wav / 1888software / CC0 1.0 / https://freesound.org/people/1888software/sounds/575525/
+  birds taking off to fly.mp3 / Hope-Sounds / CC0 1.0 / https://freesound.org/people/Hope-Sounds/sounds/499570/
+  Kea screaming / Breviceps / CC0 1.0 / https://freesound.org/people/Breviceps/sounds/456802/
+cry-snake-1~3.mp3 (뱀)
+  Snake hissing.mp3 / schreibsel / CC0 1.0 / https://freesound.org/people/schreibsel/sounds/540162/
+  Angry snake hissing. OWI.wav / JesterWhoo / CC0 1.0 / https://freesound.org/people/JesterWhoo/sounds/706977/
+  Reptiles - Snake; Timber Rattlesnake, Rattle, Close Perspective / TheKingOfGeeks360 / CC0 1.0 / https://freesound.org/people/TheKingOfGeeks360/sounds/855914/
+cry-bees-1~2.mp3 (말벌, 벌집)
+  Many bees flying around / Audeption / CC0 1.0 / https://freesound.org/people/Audeption/sounds/528265/
+  bees.wav / monotraum / CC0 1.0 / https://freesound.org/people/monotraum/sounds/574698/
+cry-bats-1~2.mp3 (박쥐 떼)
+  Bat Screech / Yoyodaman234 / CC0 1.0 / https://freesound.org/people/Yoyodaman234/sounds/667579/
+  Light Wing Flap / TurboFool / CC0 1.0 / https://freesound.org/people/TurboFool/sounds/561009/
+cry-hippo-1~2.mp3 (하마, 악어, 강의 괴물)
+  Hippopotamus Sounds / cmp1 / CC0 1.0 / https://freesound.org/people/cmp1/sounds/759858/
+  Water Splash in Lake 05.wav / vero.marengere / CC0 1.0 / https://freesound.org/people/vero.marengere/sounds/524524/
+  Monster Guttural Growl, Dry / DeqstersLab / CC0 1.0 / https://freesound.org/people/DeqstersLab/sounds/734900/
+cry-monkey-1~1.mp3 (원숭이들)
+  screaming monkey or bird.wav / sethlind / CC0 1.0 / https://freesound.org/people/sethlind/sounds/332726/
+cry-hyena-1~1.mp3 (하이에나)
+  Hyena Moan 1 / sounagix / CC0 1.0 / https://freesound.org/people/sounagix/sounds/681388/
+  Hyena-like Creature Noise sound effect / Mastersoundboy2005 / CC0 1.0 / https://freesound.org/people/Mastersoundboy2005/sounds/719047/
+cry-whale-1~1.mp3 (고래)
+  Long howl) whale and monster.wav / J.R.Mythical / CC0 1.0 / https://freesound.org/people/J.R.Mythical/sounds/563690/
+  Crashing Waves into Rocks 1 / amholma / CC0 1.0 / https://freesound.org/people/amholma/sounds/376799/
+cry-men-1~2.mp3 (습격, 도둑, 쫓는 사람들)
+  Men Shouting Hey.wav / Jace / CC0 1.0 / https://freesound.org/people/Jace/sounds/57204/
+  PEI running walking gravel dirt road 09.flac / TRP / CC0 1.0 / https://freesound.org/people/TRP/sounds/575280/
+  Hey - Men Shouting together - Jewish Wedding / khenshom / CC0 1.0 / https://freesound.org/people/khenshom/sounds/527740/
+cry-spirit-1~2.mp3 (혼령, 저주, 악몽)
+  death whistle9 / Alpaca_Audio / CC0 1.0 / https://freesound.org/people/Alpaca_Audio/sounds/876650/
+  Various short blows/puffs of air from male mouth / rykenn / CC0 1.0 / https://freesound.org/people/rykenn/sounds/432170/
+  Low chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319253/
+storm-1~3.mp3 (폭설, 혹한, 폭풍)
+  Wind singing in the mountain, some night cricket in background / felix.blume / CC0 1.0 / https://freesound.org/people/felix.blume/sounds/165526/
+  Howling wind / JSilverSound / CC0 1.0 / https://freesound.org/people/JSilverSound/sounds/528328/
+rockfall-1~1.mp3 (낙석, 산사태, 지진)
+  Rocks Crumbling from room or cave / ALLANZ10D / CC0 1.0 / https://freesound.org/people/ALLANZ10D/sounds/155934/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+use-torch-1~2.mp3 (횃불에 불을 붙임)
+  Fire.wav / danielpodlovics / CC0 1.0 / https://freesound.org/people/danielpodlovics/sounds/530355/
+  Match Ignite (No Strike) / brachern / CC0 1.0 / https://freesound.org/people/brachern/sounds/398448/
+  R09-74-Fire Torch.wav / craigsmith / CC0 1.0 / https://freesound.org/people/craigsmith/sounds/483316/
+  Up In Flames / The_Sushi / CC0 1.0 / https://freesound.org/people/The_Sushi/sounds/726563/
+use-cloth-1~3.mp3 (생가죽, 옷, 천막)
+  handleSmallLeather / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  cloth3 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  cloth2 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  handleSmallLeather2 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  cloth4 / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+  dropLeather / Kenney / CC0 1.0 / https://kenney.nl/assets/rpg-audio
+use-rope-1~2.mp3 (밧줄)
+  Leather Stress 1 (Short) / Crinkem / CC0 1.0 / https://freesound.org/people/Crinkem/sounds/501015/
+  Rope - leash - small - stretched - tighten - woosh - metalic rattle.wav / ValentinPetiteau / CC0 1.0 / https://freesound.org/people/ValentinPetiteau/sounds/624487/
+  rope leathery creaking.wav / vestibule-door / CC0 1.0 / https://freesound.org/people/vestibule-door/sounds/664929/
+use-blade-1~2.mp3 (주먹도끼, 창, 돌도끼)
+  Short Whoosh, 13x / Kinoton / CC0 1.0 / https://freesound.org/people/Kinoton/sounds/427979/
+  chopping wood_medium [459] / ElSchorscho / CC0 1.0 / https://freesound.org/people/ElSchorscho/sounds/847818/
+  Moving Boulder / themightyglider / CC0 1.0 / https://opengameart.org/content/moving-boulder
+  WOODImpt_Large Axe Chopping Small Log_HvD_OwSFX / Hano_van_Dalen / CC0 1.0 / https://freesound.org/people/Hano_van_Dalen/sounds/767326/
+use-trap-1~2.mp3 (덫)
+  Leather Stress 1 (Short) / Crinkem / CC0 1.0 / https://freesound.org/people/Crinkem/sounds/501015/
+  Deep Bone Crack/Break SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/deep-bone-crackbreak-sfx
+  Rustling Foliage in Forest / sillygrizzlies / CC0 1.0 / https://freesound.org/people/sillygrizzlies/sounds/635053/
+  Rope - leash - small - stretched - tighten - woosh - metalic rattle.wav / ValentinPetiteau / CC0 1.0 / https://freesound.org/people/ValentinPetiteau/sounds/624487/
+  looking_in_bushes.wav / vibe_crc / CC0 1.0 / https://freesound.org/people/vibe_crc/sounds/59315/
+use-charm-1~2.mp3 (부적, 목걸이, 머리 장식)
+  Bones rattle / congusbongus / CC0 1.0 / https://opengameart.org/content/bones-rattle
+  bamboo wind chimes.wav / laffik / CC0 1.0 / https://freesound.org/people/laffik/sounds/587294/
+use-flute-1~1.mp3 (피리)
+  Natural Native Flute with Lush Reverb / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/816095/
+heal-1~3.mp3 (치료)
+  Stone rolling on stone_pestle & mortar.wav / Alex_hears_things / CC0 1.0 / https://freesound.org/people/Alex_hears_things/sounds/316688/
+  Rusle of leaves 2 / Magnesus / CC0 1.0 / https://freesound.org/people/Magnesus/sounds/729440/
+join-1~2.mp3 (무리에 사람이 들어옴)
+  Hiking Boot Footsteps on Grass / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/521587/
+  Men Shouting Hey.wav / Jace / CC0 1.0 / https://freesound.org/people/Jace/sounds/57204/
+  Perc_Hand Drum_Djembe 1_ Vel 6 / CAT-FOX_ALEX / CC0 1.0 / https://freesound.org/people/CAT-FOX_ALEX/sounds/878090/
+go-1~2.mp3 (다른 장소로 감)
+  Short Whoosh, 13x / Kinoton / CC0 1.0 / https://freesound.org/people/Kinoton/sounds/427979/
+  Hiking Boot Footsteps on Grass / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/521587/
+day-1~1.mp3 (새 날이 밝음)
+  BirchBarkHorn.mp3 / shift560 / CC0 1.0 / https://freesound.org/people/shift560/sounds/182624/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  Birds singing at stream / enhuber / CC0 1.0 / https://freesound.org/people/enhuber/sounds/517913/
+night-1~1.mp3 (밤이 됨)
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Wolf howl / NaturesTemper / CC0 1.0 / https://freesound.org/people/NaturesTemper/sounds/398430/
+  Night close to a river, crickets and frogs, bird sometimes. / felix.blume / CC0 1.0 / https://freesound.org/people/felix.blume/sounds/466955/
+win-1~1.mp3 (이김)
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Men Shouting Hey.wav / Jace / CC0 1.0 / https://freesound.org/people/Jace/sounds/57204/
+  BirchBarkHorn.mp3 / shift560 / CC0 1.0 / https://freesound.org/people/shift560/sounds/182624/
+  Woo 2.wav / jayfrosting / CC0 1.0 / https://freesound.org/people/jayfrosting/sounds/333421/
+lose-1~1.mp3 (짐)
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Rocks Crumbling from room or cave / ALLANZ10D / CC0 1.0 / https://freesound.org/people/ALLANZ10D/sounds/155934/
+dice-1~4.mp3 (주사위가 한 번 튈 때)
+  die-throw-1 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+  Bones rattle / congusbongus / CC0 1.0 / https://opengameart.org/content/bones-rattle
+  Book Drop - 10 / SpaceJoe / CC0 1.0 / https://freesound.org/people/SpaceJoe/sounds/484906/
+  die-throw-2 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+  die-throw-3 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+  die-throw-4 / Kenney / CC0 1.0 / https://kenney.nl/assets/casino-audio
+end-flare-1~3.mp3 (끝 장면: 불이 크게 타오름)
+  fire-whoosh.wav / hnhnh / CC0 1.0 / https://freesound.org/people/hnhnh/sounds/244926/
+  Up In Flames / The_Sushi / CC0 1.0 / https://freesound.org/people/The_Sushi/sounds/726563/
+  Combust.wav / GrimGrum / CC0 1.0 / https://freesound.org/people/GrimGrum/sounds/412558/
+end-spray-1~5.mp3 (끝 장면: 황토를 입으로 뿜음)
+  Various short blows/puffs of air from male mouth / rykenn / CC0 1.0 / https://freesound.org/people/rykenn/sounds/432170/
+end-birds-1~1.mp3 (끝 장면: 새벽 새소리)
+  Birds singing at stream / enhuber / CC0 1.0 / https://freesound.org/people/enhuber/sounds/517913/
+  forest_birds_1.wav / NobodyYouKnowOf / CC0 1.0 / https://freesound.org/people/NobodyYouKnowOf/sounds/322355/
+end-run-1~1.mp3 (끝 장면: 달리는 발소리)
+  PEI running walking gravel dirt road 09.flac / TRP / CC0 1.0 / https://freesound.org/people/TRP/sounds/575280/
+  Giant step / DasWaff / CC0 1.0 / https://freesound.org/people/DasWaff/sounds/721601/
+end-hiss-1~3.mp3 (끝 장면: 불이 꺼짐)
+  Steam.wav / SukritSen / CC0 1.0 / https://freesound.org/people/SukritSen/sounds/398077/
+  Water Splash in Lake 05.wav / vero.marengere / CC0 1.0 / https://freesound.org/people/vero.marengere/sounds/524524/
+end-wind-1~3.mp3 (끝 장면: 바람)
+  Howling wind / JSilverSound / CC0 1.0 / https://freesound.org/people/JSilverSound/sounds/528328/
+  Wind singing in the mountain, some night cricket in background / felix.blume / CC0 1.0 / https://freesound.org/people/felix.blume/sounds/165526/
+end-click-1~1.mp3 (끝 장면: 손전등 켜기)
+  Flashlight ON OFF clicks.ogg / Unaxete / CC0 1.0 / https://freesound.org/people/Unaxete/sounds/355073/
+end-steps-1~1.mp3 (끝 장면: 걸어 들어오는 발소리)
+  Hiking Boot Footsteps on Stone / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/521590/
+end-blizzard-1~1.mp3 (끝 장면: 눈보라 바람)
+  Wind singing in the mountain, some night cricket in background / felix.blume / CC0 1.0 / https://freesound.org/people/felix.blume/sounds/165526/
+end-crack-1~3.mp3 (끝 장면: 돌이 갈라짐)
+  Deep Bone Crack/Break SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/deep-bone-crackbreak-sfx
+  Single Rock hit dirt 2.wav / worthahep88 / CC0 1.0 / https://freesound.org/people/worthahep88/sounds/319229/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Large rocks.mp3 / shatterstars / CC0 1.0 / https://freesound.org/people/shatterstars/sounds/402584/
+end-grind-1~2.mp3 (끝 장면: 돌판이 갈리며 밀려남)
+  Stone Slab Door Grinding - Heavy Rock Scrape (Mono) / NahuelMartinez / CC0 1.0 / https://freesound.org/people/NahuelMartinez/sounds/844329/
+  Scraping Stone  / dslrguide / CC0 1.0 / https://freesound.org/people/dslrguide/sounds/321488/
+  Stone Push / msavioti / CC0 1.0 / https://freesound.org/people/msavioti/sounds/558216/
+end-shatter-1~3.mp3 (끝 장면: 큰 돌이 떨어져 부서짐)
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Rocks Crumbling from room or cave / ALLANZ10D / CC0 1.0 / https://freesound.org/people/ALLANZ10D/sounds/155934/
+  Deep Bone Crack/Break SFX / Zane Little Music / CC0 1.0 / https://opengameart.org/content/deep-bone-crackbreak-sfx
+  Large rocks.mp3 / shatterstars / CC0 1.0 / https://freesound.org/people/shatterstars/sounds/402584/
+  Tumbling Rocks / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/488660/
+far-day-1~6.mp3 (낮: 먼 새와 짐승)
+  Morning in swiss mountain / xkeril / CC0 1.0 / https://freesound.org/people/xkeril/sounds/757868/
+  Birds singing at stream / enhuber / CC0 1.0 / https://freesound.org/people/enhuber/sounds/517913/
+  Voice elephant.mp3 / vataaa / CC0 1.0 / https://freesound.org/people/vataaa/sounds/148873/
+far-night-1~5.mp3 (밤: 부엉이와 먼 늑대)
+  Owl Hoot / Breviceps / CC0 1.0 / https://freesound.org/people/Breviceps/sounds/465697/
+  eagle owl.wav / bruno.auzet / CC0 1.0 / https://freesound.org/people/bruno.auzet/sounds/701135/
+  Wolf howl / NaturesTemper / CC0 1.0 / https://freesound.org/people/NaturesTemper/sounds/398430/
+  howl.wav / taure / CC0 1.0 / https://freesound.org/people/taure/sounds/369589/
+far-cave-1~5.mp3 (동굴: 물방울과 떨어지는 돌)
+  Many drops of water in a big cave (Karstic system Ojo Guareña, Burgos, Spain) / nomadas / CC0 1.0 / https://freesound.org/people/nomadas/sounds/609161/
+  Water Dripping in Cave.wav / Sclolex / CC0 1.0 / https://freesound.org/people/Sclolex/sounds/177958/
+  Tumbling Rocks / Fission9 / CC0 1.0 / https://freesound.org/people/Fission9/sounds/488660/
+
+배경 소리 (일부를 잘라 처음과 끝을 이음)
+amb-day.mp3 (낮의 새와 들)
+  Birds singing at stream / enhuber / CC0 1.0 / https://freesound.org/people/enhuber/sounds/517913/
+amb-night.mp3 (밤의 풀벌레와 개구리)
+  Crickets At Night - Raw sound / Defelozedd94 / CC0 1.0 / https://freesound.org/people/Defelozedd94/sounds/522299/
+  Night close to a river, crickets and frogs, bird sometimes. / felix.blume / CC0 1.0 / https://freesound.org/people/felix.blume/sounds/466955/
+amb-wind.mp3 (산바람)
+  Wind singing in the mountain, some night cricket in background / felix.blume / CC0 1.0 / https://freesound.org/people/felix.blume/sounds/165526/
+amb-river.mp3 (시내와 폭포)
+  Creek Trickle / willstepp / CC0 1.0 / https://freesound.org/people/willstepp/sounds/188296/
+  Distant Waterfall / Skannemusic / CC0 1.0 / https://freesound.org/people/Skannemusic/sounds/740274/
+amb-fire.mp3 (모닥불)
+  campfire medium slight forest slap echo.flac / kyles / CC0 1.0 / https://freesound.org/people/kyles/sounds/453784/
+amb-cave.mp3 (동굴의 물방울)
+  Many drops of water in a big cave (Karstic system Ojo Guareña, Burgos, Spain) / nomadas / CC0 1.0 / https://freesound.org/people/nomadas/sounds/609161/
+  Drops in the small cave / Selector / CC0 1.0 / https://freesound.org/people/Selector/sounds/402929/
+
+울림
+room-open.mp3 (바깥의 메아리)
+  Winter Forest 01.wav / greybrother01 / CC0 1.0 / https://freesound.org/people/greybrother01/sounds/463610/
+room-cave.mp3 (동굴의 메아리)
+  IR_ST_Cave_02.wav / Tim_Verberne / CC0 1.0 / https://freesound.org/people/Tim_Verberne/sounds/537631/
+
+음악 (악보는 design/소리/score.py: 녹음을 박자에 맞춰 놓음)
+music-lobby.mp3 (로비)
+  throat_sing.wav / boobaloo / CC0 1.0 / https://freesound.org/people/boobaloo/sounds/318638/
+  Didgeridoo.wav / Jandre160108 / CC0 1.0 / https://freesound.org/people/Jandre160108/sounds/437396/
+  woman humming / Pennywind / CC0 1.0 / https://freesound.org/people/Pennywind/sounds/816688/
+  Tomtom6_TribalFloor.wav / hello_flowers / CC0 1.0 / https://freesound.org/people/hello_flowers/sounds/30822/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  Perc_Hand Drum_Djembe 1_ Vel 6 / CAT-FOX_ALEX / CC0 1.0 / https://freesound.org/people/CAT-FOX_ALEX/sounds/878090/
+  Hand_Drum_UI_Processed_-04 / SignatureSoundsOrg / CC0 1.0 / https://freesound.org/people/SignatureSoundsOrg/sounds/883576/
+  shamanic drum 1.ogg / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/275376/
+  tyatya chkharsh and shaman drum.wav / divjedrevo / CC0 1.0 / https://freesound.org/people/divjedrevo/sounds/495627/
+  Clatter of sticks on sticks or bones on bones / Wigglesworth / CC0 1.0 / https://freesound.org/people/Wigglesworth/sounds/837032/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Various short blows/puffs of air from male mouth / rykenn / CC0 1.0 / https://freesound.org/people/rykenn/sounds/432170/
+  Native American Style Flute Bamboo Low A3 Riff / Wood_Flutes / CC0 1.0 / https://freesound.org/people/Wood_Flutes/sounds/265867/
+  Low chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319253/
+  High chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319254/
+  Kauk Swedish ancient herding call / ZebNilsson / CC0 1.0 / https://freesound.org/people/ZebNilsson/sounds/787732/
+music-day-1.mp3 (낮)
+  throat_sing.wav / boobaloo / CC0 1.0 / https://freesound.org/people/boobaloo/sounds/318638/
+  Didgeridoo.wav / Jandre160108 / CC0 1.0 / https://freesound.org/people/Jandre160108/sounds/437396/
+  Tomtom6_TribalFloor.wav / hello_flowers / CC0 1.0 / https://freesound.org/people/hello_flowers/sounds/30822/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  Perc_Hand Drum_Djembe 1_ Vel 6 / CAT-FOX_ALEX / CC0 1.0 / https://freesound.org/people/CAT-FOX_ALEX/sounds/878090/
+  Hand_Drum_UI_Processed_-04 / SignatureSoundsOrg / CC0 1.0 / https://freesound.org/people/SignatureSoundsOrg/sounds/883576/
+  shamanic drum 1.ogg / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/275376/
+  Clatter of sticks on sticks or bones on bones / Wigglesworth / CC0 1.0 / https://freesound.org/people/Wigglesworth/sounds/837032/
+  tyatya chkharsh and shaman drum.wav / divjedrevo / CC0 1.0 / https://freesound.org/people/divjedrevo/sounds/495627/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Various short blows/puffs of air from male mouth / rykenn / CC0 1.0 / https://freesound.org/people/rykenn/sounds/432170/
+  Natural Native Flute with Lush Reverb / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/816095/
+  Flute Chamber (beautiful winds deep reverb) / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/814710/
+  Native American Style Flute Bamboo Low A3 Riff / Wood_Flutes / CC0 1.0 / https://freesound.org/people/Wood_Flutes/sounds/265867/
+  Kauk Swedish ancient herding call / ZebNilsson / CC0 1.0 / https://freesound.org/people/ZebNilsson/sounds/787732/
+music-day-2.mp3 (낮)
+  ThroatSingingMe / TeemeisterYuLu / CC0 1.0 / https://freesound.org/people/TeemeisterYuLu/sounds/766955/
+  Didgeridoo.wav / Jandre160108 / CC0 1.0 / https://freesound.org/people/Jandre160108/sounds/437396/
+  tyatya chkharsh and shaman drum.wav / divjedrevo / CC0 1.0 / https://freesound.org/people/divjedrevo/sounds/495627/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Tomtom6_TribalFloor.wav / hello_flowers / CC0 1.0 / https://freesound.org/people/hello_flowers/sounds/30822/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Flute Chamber (beautiful winds deep reverb) / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/814710/
+  Natural Native Flute with Lush Reverb / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/816095/
+  High chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319254/
+  Kauk Swedish ancient herding call / ZebNilsson / CC0 1.0 / https://freesound.org/people/ZebNilsson/sounds/787732/
+music-day-3.mp3 (낮)
+  throat_sing.wav / boobaloo / CC0 1.0 / https://freesound.org/people/boobaloo/sounds/318638/
+  Didgeridoo.wav / Jandre160108 / CC0 1.0 / https://freesound.org/people/Jandre160108/sounds/437396/
+  woman humming / Pennywind / CC0 1.0 / https://freesound.org/people/Pennywind/sounds/816688/
+  Tomtom6_TribalFloor.wav / hello_flowers / CC0 1.0 / https://freesound.org/people/hello_flowers/sounds/30822/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  shamanic drum 1.ogg / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/275376/
+  Perc_Hand Drum_Djembe 1_ Vel 6 / CAT-FOX_ALEX / CC0 1.0 / https://freesound.org/people/CAT-FOX_ALEX/sounds/878090/
+  Hand_Drum_UI_Processed_-04 / SignatureSoundsOrg / CC0 1.0 / https://freesound.org/people/SignatureSoundsOrg/sounds/883576/
+  Clatter of sticks on sticks or bones on bones / Wigglesworth / CC0 1.0 / https://freesound.org/people/Wigglesworth/sounds/837032/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Native American Style Flute Bamboo Low A3 Riff / Wood_Flutes / CC0 1.0 / https://freesound.org/people/Wood_Flutes/sounds/265867/
+music-night-1.mp3 (밤)
+  Throat Singing in a Cave / borralbi / CC0 1.0 / https://freesound.org/people/borralbi/sounds/351980/
+  Kargyraa Throat Chant/Singing (Lower Register Vocal Folds) / Hjaarlmarch / CC0 1.0 / https://freesound.org/people/Hjaarlmarch/sounds/732443/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Clatter of sticks on sticks or bones on bones / Wigglesworth / CC0 1.0 / https://freesound.org/people/Wigglesworth/sounds/837032/
+  Various short blows/puffs of air from male mouth / rykenn / CC0 1.0 / https://freesound.org/people/rykenn/sounds/432170/
+  BirchBarkHorn.mp3 / shift560 / CC0 1.0 / https://freesound.org/people/shift560/sounds/182624/
+  Conch.wav / RoofDog / CC0 1.0 / https://freesound.org/people/RoofDog/sounds/78974/
+  Low chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319253/
+  woman humming / Pennywind / CC0 1.0 / https://freesound.org/people/Pennywind/sounds/816688/
+music-night-2.mp3 (밤)
+  Overtone singing -Kargyraa.wav / nemaavla / CC0 1.0 / https://freesound.org/people/nemaavla/sounds/240917/
+  ThroatSingingMe / TeemeisterYuLu / CC0 1.0 / https://freesound.org/people/TeemeisterYuLu/sounds/766955/
+  UduStereoLoop.wav / pjcohen / CC0 1.0 / https://freesound.org/people/pjcohen/sounds/414447/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Natural Native Flute with Lush Reverb / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/816095/
+  Flute Chamber (beautiful winds deep reverb) / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/814710/
+  sheepbone flute / Hedmarking / CC0 1.0 / https://freesound.org/people/Hedmarking/sounds/179061/
+  Various short blows/puffs of air from male mouth / rykenn / CC0 1.0 / https://freesound.org/people/rykenn/sounds/432170/
+music-night-3.mp3 (밤)
+  이 게임을 위해 ACE-Step 1.5(MIT)로 만든 곡 / https://github.com/ace-step/ACE-Step-1.5
+music-night-4.mp3 (밤)
+  이 게임을 위해 ACE-Step 1.5(MIT)로 만든 곡 / https://github.com/ace-step/ACE-Step-1.5
+music-win.mp3 (승리)
+  shamanic drum 1.ogg / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/275376/
+  Tomtom6_TribalFloor.wav / hello_flowers / CC0 1.0 / https://freesound.org/people/hello_flowers/sounds/30822/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  Frame drum_oneshot_RAW_15.wav / cabled_mess / CC0 1.0 / https://freesound.org/people/cabled_mess/sounds/345635/
+  Perc_Hand Drum_Djembe 1_ Vel 6 / CAT-FOX_ALEX / CC0 1.0 / https://freesound.org/people/CAT-FOX_ALEX/sounds/878090/
+  Hand_Drum_UI_Processed_-04 / SignatureSoundsOrg / CC0 1.0 / https://freesound.org/people/SignatureSoundsOrg/sounds/883576/
+  tyatya chkharsh and shaman drum.wav / divjedrevo / CC0 1.0 / https://freesound.org/people/divjedrevo/sounds/495627/
+  Clatter of sticks on sticks or bones on bones / Wigglesworth / CC0 1.0 / https://freesound.org/people/Wigglesworth/sounds/837032/
+  Men Shouting Hey.wav / Jace / CC0 1.0 / https://freesound.org/people/Jace/sounds/57204/
+  BirchBarkHorn.mp3 / shift560 / CC0 1.0 / https://freesound.org/people/shift560/sounds/182624/
+  shofar blast medium length two tone.m4a / Sonicsheep / CC0 1.0 / https://freesound.org/people/Sonicsheep/sounds/479310/
+  High chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319254/
+  Woo 2.wav / jayfrosting / CC0 1.0 / https://freesound.org/people/jayfrosting/sounds/333421/
+  R08-25-Men with Various Reactions.wav / craigsmith / CC0 1.0 / https://freesound.org/people/craigsmith/sounds/480794/
+music-lose.mp3 (패배)
+  throat_sing.wav / boobaloo / CC0 1.0 / https://freesound.org/people/boobaloo/sounds/318638/
+  Drum Hit 3.wav / robertmcdonald / CC0 1.0 / https://freesound.org/people/robertmcdonald/sounds/139507/
+  DMP068001 RAINSTICK FAST.wav / martypinso / CC0 1.0 / https://freesound.org/people/martypinso/sounds/22610/
+  Flute Chamber (beautiful winds deep reverb) / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/814710/
+  Natural Native Flute with Lush Reverb / CVLTIV8R / CC0 1.0 / https://freesound.org/people/CVLTIV8R/sounds/816095/
+  woman humming / Pennywind / CC0 1.0 / https://freesound.org/people/Pennywind/sounds/816688/
+  Low chant.wav / adharca / CC0 1.0 / https://freesound.org/people/adharca/sounds/319253/

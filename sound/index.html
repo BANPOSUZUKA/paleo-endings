@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>팔레오 소리</title>
+<style>
+@font-face { font-family:연성; src:url(../yeonsung.woff2) format('woff2') }
+@font-face { font-family:나눔; font-weight:700; src:url(../nanum.woff2) format('woff2') }
+* { box-sizing:border-box }
+:root { color-scheme:dark }
+body { margin:0; padding:clamp(16px,2.6vw,48px); background:#14100d; color:#f3e6d0; font:700 17px/1.4 나눔,"Malgun Gothic",sans-serif; word-break:keep-all }
+h1, h2, h3 { font-family:연성,"Malgun Gothic",sans-serif; font-weight:400; line-height:1.1 }
+h1 { margin:0; font-size:clamp(30px,3.4vw,54px) }
+h2 { margin:1.4em 0 .4em; font-size:clamp(26px,2.5vw,40px); color:#e8b985 }
+h3 { margin:1em 0 .45em; font-size:23px }
+b { flex:none; min-width:2.1em; font-size:19px; color:#e2a467; text-align:center }
+audio { flex:1; min-width:0; width:100%; height:42px }
+.recs, .songs, .fx, .places { display:grid; gap:10px 22px; grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr)) }
+.recs { grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)) }
+.places { grid-template-columns:repeat(auto-fill,minmax(170px,1fr)) }
+.rec h3 { margin-top:0 }
+label, .song, .one { display:flex; align-items:center; gap:10px; min-height:44px }
+label { margin-bottom:8px }
+label span { flex:none; width:2.6em }
+.one span { flex:1 }
+button { min-height:42px; padding:7px 16px; font:inherit; color:inherit; border:1px solid #6d5137; border-radius:9px; background:#2a1e15; cursor:pointer }
+button:hover { border-color:#e2a467; background:#3a2a1c }
+.new, .place[aria-pressed=true] { background:#7a4a22; border-color:#c98a4c }
+.new:hover, .place[aria-pressed=true]:hover { background:#8f5829 }
+.place { display:flex; align-items:center; gap:8px; text-align:left }
+:focus-visible { outline:3px solid #ffd08a; outline-offset:3px }
+footer { margin-top:3em; font-size:14px; color:#b59f84 }
+footer a { color:inherit }
+</style>
+</head>
+<body>
+<h1>팔레오 소리</h1>
+<h2>게임에서 들리는 그대로</h2>
+<div class="recs">
+<div class="rec"><h3>첫날</h3><label><span>예전</span><audio controls preload="none" src="old-day.mp3"></audio></label><label><span>새것</span><audio controls preload="none" src="new-day.mp3"></audio></label></div>
+<div class="rec"><h3>밤</h3><label><span>예전</span><audio controls preload="none" src="old-night.mp3"></audio></label><label><span>새것</span><audio controls preload="none" src="new-night.mp3"></audio></label></div>
+</div>
+<h2>음악</h2>
+<h3>로비</h3>
+<div class="songs">
+<div class="song"><b>1</b><audio controls preload="none" src="sfx/music-lobby.mp3" aria-label="1번 로비"></audio></div>
+</div>
+<h3>낮</h3>
+<div class="songs">
+<div class="song"><b>2</b><audio controls preload="none" src="sfx/music-day-1.mp3" aria-label="2번 낮"></audio></div>
+<div class="song"><b>3</b><audio controls preload="none" src="sfx/music-day-2.mp3" aria-label="3번 낮"></audio></div>
+<div class="song"><b>4</b><audio controls preload="none" src="sfx/music-day-3.mp3" aria-label="4번 낮"></audio></div>
+</div>
+<h3>밤</h3>
+<div class="songs">
+<div class="song"><b>5</b><audio controls preload="none" src="sfx/music-night-1.mp3" aria-label="5번 밤"></audio></div>
+<div class="song"><b>6</b><audio controls preload="none" src="sfx/music-night-2.mp3" aria-label="6번 밤"></audio></div>
+<div class="song"><b>7</b><audio controls preload="none" src="sfx/music-night-3.mp3" aria-label="7번 밤"></audio></div>
+<div class="song"><b>8</b><audio controls preload="none" src="sfx/music-night-4.mp3" aria-label="8번 밤"></audio></div>
+</div>
+<h3>이겼을 때</h3>
+<div class="songs">
+<div class="song"><b>9</b><audio controls preload="none" src="sfx/music-win.mp3" aria-label="9번 이겼을 때"></audio></div>
+</div>
+<h3>졌을 때</h3>
+<div class="songs">
+<div class="song"><b>10</b><audio controls preload="none" src="sfx/music-lose.mp3" aria-label="10번 졌을 때"></audio></div>
+</div>
+<h2>장소의 소리</h2>
+<div class="places">
+<button type="button" class="place" aria-pressed="false" data-place="camp" data-night="0"><b>11</b>야영지 낮</button>
+<button type="button" class="place" aria-pressed="false" data-place="camp" data-night="1"><b>12</b>야영지 밤</button>
+<button type="button" class="place" aria-pressed="false" data-place="bench" data-night="0"><b>13</b>제작소 낮</button>
+<button type="button" class="place" aria-pressed="false" data-place="bench" data-night="1"><b>14</b>제작소 밤</button>
+<button type="button" class="place" aria-pressed="false" data-place="cave" data-night="0"><b>15</b>동굴 낮</button>
+<button type="button" class="place" aria-pressed="false" data-place="cave" data-night="1"><b>16</b>동굴 밤</button>
+<button type="button" class="place" aria-pressed="false" data-place="wild" data-night="0"><b>17</b>황야 낮</button>
+<button type="button" class="place" aria-pressed="false" data-place="wild" data-night="1"><b>18</b>황야 밤</button>
+<button type="button" class="place" aria-pressed="false" data-place="farm" data-night="0"><b>19</b>농장 낮</button>
+<button type="button" class="place" aria-pressed="false" data-place="farm" data-night="1"><b>20</b>농장 밤</button>
+</div>
+<h2>효과음</h2>
+<h3>단추와 카드</h3>
+<div class="fx">
+<div class="one"><b>21</b><span>단추</span><button type="button" data-old="click">예전</button><button type="button" class="new" data-new="click">새것</button></div>
+<div class="one"><b>22</b><span>카드 공개</span><button type="button" data-old="card-open">예전</button><button type="button" class="new" data-new="card-open">새것</button></div>
+<div class="one"><b>23</b><span>카드 옮기기</span><button type="button" class="new" data-new="card-move">새것</button></div>
+<div class="one"><b>24</b><span>카드 버리기</span><button type="button" data-old="card-discard">예전</button><button type="button" class="new" data-new="card-discard">새것</button></div>
+<div class="one"><b>25</b><span>카드 섞기</span><button type="button" data-old="card-shuffle">예전</button><button type="button" class="new" data-new="card-shuffle">새것</button></div>
+<div class="one"><b>26</b><span>주사위</span><button type="button" data-old="dice">예전</button><button type="button" class="new" data-new="dice">새것</button></div>
+<div class="one"><b>27</b><span>다른 장소로 가기</span><button type="button" class="new" data-new="go">새것</button></div>
+</div>
+<h3>얻기와 만들기</h3>
+<div class="fx">
+<div class="one"><b>28</b><span>식량 얻기</span><button type="button" data-old="food">예전</button><button type="button" class="new" data-new="food">새것</button></div>
+<div class="one"><b>29</b><span>나무 얻기</span><button type="button" data-old="wood">예전</button><button type="button" class="new" data-new="wood">새것</button></div>
+<div class="one"><b>30</b><span>돌 얻기</span><button type="button" data-old="stone">예전</button><button type="button" class="new" data-new="stone">새것</button></div>
+<div class="one"><b>31</b><span>도구 만들기</span><button type="button" data-old="craft">예전</button><button type="button" class="new" data-new="craft">새것</button></div>
+<div class="one"><b>32</b><span>벽화 조각 얻기</span><button type="button" data-old="mural">예전</button><button type="button" class="new" data-new="mural">새것</button></div>
+<div class="one"><b>33</b><span>사람이 들어옴</span><button type="button" class="new" data-new="join">새것</button></div>
+<div class="one"><b>34</b><span>지원</span><button type="button" data-old="help">예전</button><button type="button" class="new" data-new="help">새것</button></div>
+</div>
+<h3>쓰기</h3>
+<div class="fx">
+<div class="one"><b>35</b><span>식량 먹기</span><button type="button" class="new" data-new="eat">새것</button></div>
+<div class="one"><b>36</b><span>횃불</span><button type="button" class="new" data-new="use-torch">새것</button></div>
+<div class="one"><b>37</b><span>생가죽, 옷, 천막</span><button type="button" class="new" data-new="use-cloth">새것</button></div>
+<div class="one"><b>38</b><span>밧줄</span><button type="button" class="new" data-new="use-rope">새것</button></div>
+<div class="one"><b>39</b><span>주먹도끼, 창, 돌도끼</span><button type="button" class="new" data-new="use-blade">새것</button></div>
+<div class="one"><b>40</b><span>덫</span><button type="button" class="new" data-new="use-trap">새것</button></div>
+<div class="one"><b>41</b><span>부적, 목걸이, 머리 장식</span><button type="button" class="new" data-new="use-charm">새것</button></div>
+<div class="one"><b>42</b><span>피리</span><button type="button" class="new" data-new="use-flute">새것</button></div>
+<div class="one"><b>43</b><span>치료</span><button type="button" class="new" data-new="heal">새것</button></div>
+</div>
+<h3>다침과 해골</h3>
+<div class="fx">
+<div class="one"><b>44</b><span>부상</span><button type="button" data-old="wound">예전</button><button type="button" class="new" data-new="wound">새것</button></div>
+<div class="one"><b>45</b><span>사람을 잃고 해골</span><button type="button" data-old="death">예전</button><button type="button" class="new" data-new="death">새것</button></div>
+</div>
+<h3>카드를 뒤집은 자리</h3>
+<div class="fx">
+<div class="one"><b>46</b><span>숲</span><button type="button" class="new" data-new="land-forest">새것</button></div>
+<div class="one"><b>47</b><span>강, 늪</span><button type="button" class="new" data-new="land-water">새것</button></div>
+<div class="one"><b>48</b><span>산, 동굴, 봉우리</span><button type="button" class="new" data-new="land-rock">새것</button></div>
+<div class="one"><b>49</b><span>겨울</span><button type="button" class="new" data-new="land-snow">새것</button></div>
+<div class="one"><b>50</b><span>바다</span><button type="button" class="new" data-new="land-sea">새것</button></div>
+<div class="one"><b>51</b><span>화산</span><button type="button" class="new" data-new="land-fire">새것</button></div>
+<div class="one"><b>52</b><span>집</span><button type="button" class="new" data-new="land-home">새것</button></div>
+<div class="one"><b>53</b><span>사람</span><button type="button" class="new" data-new="land-person">새것</button></div>
+<div class="one"><b>54</b><span>빨간 카드</span><button type="button" class="new" data-new="danger">새것</button></div>
+<div class="one"><b>55</b><span>비밀 카드</span><button type="button" data-old="secret">예전</button><button type="button" class="new" data-new="secret">새것</button></div>
+<div class="one"><b>56</b><span>꿈 카드</span><button type="button" data-old="secret">예전</button><button type="button" class="new" data-new="dream">새것</button></div>
+</div>
+<h3>짐승과 사람</h3>
+<div class="fx">
+<div class="one"><b>57</b><span>매머드, 코끼리</span><button type="button" data-old="danger-mammoth">예전</button><button type="button" class="new" data-new="cry-mammoth">새것</button></div>
+<div class="one"><b>58</b><span>늑대</span><button type="button" data-old="danger-beast">예전</button><button type="button" class="new" data-new="cry-wolf">새것</button></div>
+<div class="one"><b>59</b><span>사자, 호랑이, 검치호, 표범</span><button type="button" data-old="danger-beast">예전</button><button type="button" class="new" data-new="cry-cat">새것</button></div>
+<div class="one"><b>60</b><span>곰</span><button type="button" data-old="danger-beast">예전</button><button type="button" class="new" data-new="cry-bear">새것</button></div>
+<div class="one"><b>61</b><span>멧돼지, 돼지, 맥</span><button type="button" class="new" data-new="cry-boar">새것</button></div>
+<div class="one"><b>62</b><span>들소, 황소, 소</span><button type="button" class="new" data-new="cry-ox">새것</button></div>
+<div class="one"><b>63</b><span>산양, 염소, 양</span><button type="button" class="new" data-new="cry-goat">새것</button></div>
+<div class="one"><b>64</b><span>도도</span><button type="button" class="new" data-new="cry-dodo">새것</button></div>
+<div class="one"><b>65</b><span>큰 새</span><button type="button" class="new" data-new="cry-bird">새것</button></div>
+<div class="one"><b>66</b><span>뱀</span><button type="button" data-old="danger-snake">예전</button><button type="button" class="new" data-new="cry-snake">새것</button></div>
+<div class="one"><b>67</b><span>말벌, 벌집</span><button type="button" class="new" data-new="cry-bees">새것</button></div>
+<div class="one"><b>68</b><span>박쥐 떼</span><button type="button" class="new" data-new="cry-bats">새것</button></div>
+<div class="one"><b>69</b><span>하마, 악어, 강의 괴물</span><button type="button" class="new" data-new="cry-hippo">새것</button></div>
+<div class="one"><b>70</b><span>원숭이들</span><button type="button" class="new" data-new="cry-monkey">새것</button></div>
+<div class="one"><b>71</b><span>하이에나</span><button type="button" class="new" data-new="cry-hyena">새것</button></div>
+<div class="one"><b>72</b><span>고래</span><button type="button" class="new" data-new="cry-whale">새것</button></div>
+<div class="one"><b>73</b><span>습격, 도둑, 쫓는 사람들</span><button type="button" class="new" data-new="cry-men">새것</button></div>
+<div class="one"><b>74</b><span>혼령, 저주, 악몽</span><button type="button" class="new" data-new="cry-spirit">새것</button></div>
+</div>
+<h3>궂은 날씨와 돌사태</h3>
+<div class="fx">
+<div class="one"><b>75</b><span>폭설, 혹한, 폭풍</span><button type="button" class="new" data-new="storm">새것</button></div>
+<div class="one"><b>76</b><span>낙석, 산사태, 지진</span><button type="button" class="new" data-new="rockfall">새것</button></div>
+</div>
+<h3>하루와 끝</h3>
+<div class="fx">
+<div class="one"><b>77</b><span>새 날이 밝음</span><button type="button" data-old="day">예전</button><button type="button" class="new" data-new="day">새것</button></div>
+<div class="one"><b>78</b><span>밤이 됨</span><button type="button" data-old="night">예전</button><button type="button" class="new" data-new="night">새것</button></div>
+<div class="one"><b>79</b><span>이김</span><button type="button" data-old="win">예전</button><button type="button" class="new" data-new="win">새것</button></div>
+<div class="one"><b>80</b><span>짐</span><button type="button" data-old="lose">예전</button><button type="button" class="new" data-new="lose">새것</button></div>
+</div>
+<h3>이기고 지는 장면</h3>
+<div class="fx">
+<div class="one"><b>81</b><span>불이 크게 타오름</span><button type="button" data-old="end-flare">예전</button><button type="button" class="new" data-new="end-flare">새것</button></div>
+<div class="one"><b>82</b><span>황토를 입으로 뿜음</span><button type="button" data-old="end-spray">예전</button><button type="button" class="new" data-new="end-spray">새것</button></div>
+<div class="one"><b>83</b><span>새벽 새소리</span><button type="button" data-old="end-birds">예전</button><button type="button" class="new" data-new="end-birds">새것</button></div>
+<div class="one"><b>84</b><span>달리는 발소리</span><button type="button" data-old="end-run">예전</button><button type="button" class="new" data-new="end-run">새것</button></div>
+<div class="one"><b>85</b><span>불이 꺼짐</span><button type="button" data-old="end-hiss">예전</button><button type="button" class="new" data-new="end-hiss">새것</button></div>
+<div class="one"><b>86</b><span>바람</span><button type="button" data-old="end-wind">예전</button><button type="button" class="new" data-new="end-wind">새것</button></div>
+<div class="one"><b>87</b><span>손전등 켜기</span><button type="button" data-old="end-click">예전</button><button type="button" class="new" data-new="end-click">새것</button></div>
+<div class="one"><b>88</b><span>걸어 들어오는 발소리</span><button type="button" data-old="end-steps">예전</button><button type="button" class="new" data-new="end-steps">새것</button></div>
+<div class="one"><b>89</b><span>눈보라 바람</span><button type="button" data-old="end-blizzard">예전</button><button type="button" class="new" data-new="end-blizzard">새것</button></div>
+<div class="one"><b>90</b><span>돌이 갈라짐</span><button type="button" data-old="end-crack">예전</button><button type="button" class="new" data-new="end-crack">새것</button></div>
+<div class="one"><b>91</b><span>돌판이 갈리며 밀려남</span><button type="button" data-old="end-grind">예전</button><button type="button" class="new" data-new="end-grind">새것</button></div>
+<div class="one"><b>92</b><span>큰 돌이 떨어져 부서짐</span><button type="button" data-old="end-shatter">예전</button><button type="button" class="new" data-new="end-shatter">새것</button></div>
+</div>
+<h3>멀리서 들리는 소리</h3>
+<div class="fx">
+<div class="one"><b>93</b><span>낮</span><button type="button" class="new" data-new="far-day">새것</button></div>
+<div class="one"><b>94</b><span>밤</span><button type="button" class="new" data-new="far-night">새것</button></div>
+<div class="one"><b>95</b><span>동굴</span><button type="button" class="new" data-new="far-cave">새것</button></div>
+</div>
+<footer><a href="sfx/CREDITS.txt">소리와 음악의 출처</a><br>예전 녹음의 음악: Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+<script type="module">
+import { play, stand, setSound } from './sound.mjs';
+const all = [...document.querySelectorAll('audio')], places = [...document.querySelectorAll('.place')], old = new Map();
+function place(on) {                                              // 누른 장소의 소리만, 다시 누르면 멈춘다
+  for (const b of places) b.setAttribute('aria-pressed', b === on);
+  stand(on ? on.dataset.place : 'none', on?.dataset.night === '1');
+}
+setSound({ music: false }); place(null);
+for (const a of all) a.addEventListener('play', () => { place(null); for (const b of all) if (b !== a) b.pause(); });
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (!b.dataset.new && !b.dataset.old) { for (const a of all) a.pause(); return place(b.getAttribute('aria-pressed') === 'true' ? null : b); }
+  if (b.dataset.new) return play(b.dataset.new);
+  const a = old.get(b.dataset.old) ?? new Audio(`old/${b.dataset.old}.mp3`); old.set(b.dataset.old, a); a.currentTime = 0; a.play();
+});
+</script>
+</body>
+</html>
